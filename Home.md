@@ -1,4 +1,4 @@
-# 通用的ListAdapter适配器，主要思路：
+# 通用的ListAdapter适配器，针对目前的应用，几乎所有的界面都可以通过ListView来显示，整个应用只需要一个Adapter即可，不同页面只需要组装不同的数据就可以，思路如下：
 # 1. 通过数据来驱动显示，由数据对象来决定对应的View显示
 # 2. 界面显示采用二维数组的方式填充数据
 # 3. Adapter接收继承自CellListDataBase的数据对象数组，其中每个继承CellListDataBase的对象，内部还有一个CellDataBase的对象数据数组
