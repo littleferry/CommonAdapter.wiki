@@ -11,3 +11,5 @@
 # 创建需要扩展的数据对象，分别从CellListDataBase，CellDataBase继承，实现对应的newCellGroup， newGroup，可以参考：CellListDataNx1，CellDataNx1
 # 创建对应的CellListGroupBase，CellGroupBase的派生类，可以参考CellListGroupNx1和CellListDataNx1
 # 把需要显示的数据对象放到ArrayList<CellListDataBase> 数组中，调用Adapter的resetList或replaceList方法即可
+
+# 所以一个应用的开发过程，是不断完善CommonAdapter支持的Group，这些Group可以复用在其他项目中，不需要重复造轮子，达到一定的积累后，在应用中新增页面，将会是非常轻松简单的事情，只需要关注界面上各个部分对应的数据对象，放到数组中，界面就能根据数据数组按要求显示出来
